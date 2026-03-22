@@ -49,3 +49,7 @@ yarn-error.log*
 
 # Test
 coverage/
+
+# Temp build scripts
+generate_icons.py
+*.jpeg

@@ -2,171 +2,176 @@
 
 <div align="center">
 
-**神经宫殿 - 可视化记忆导航工具**
+**Neural Palace - Visual Memory Navigation Tool**
 
 *A Visual Memory Palace Navigator*
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-lightgrey.svg)]()
+[![Release](https://img.shields.io/badge/release-v1.1-green.svg)](https://github.com/sideonkeibulllll/NeuralPalace-memory-palace/releases)
+
+English | [简体中文](README_CN.md)
 
 </div>
 
 ---
 
-## 简介
+## Introduction
 
-NeuralPalace 是一款基于记忆宫殿技术的可视化导航工具，帮助用户通过空间记忆法构建、管理和导航复杂的知识体系。
+NeuralPalace is a visual navigation tool based on the memory palace technique, helping users build, manage, and navigate complex knowledge systems through spatial memory methods.
 
-记忆宫殿（Method of Loci）是一种古老的记忆术，通过将信息与熟悉的空间位置关联，实现高效记忆。NeuralPalace 将这一技术数字化，提供无限画布、节点连接、路径规划等功能，让记忆宫殿的构建变得直观而高效。
+The Memory Palace (Method of Loci) is an ancient mnemonic technique that achieves efficient memorization by associating information with familiar spatial locations. NeuralPalace digitizes this technique, providing features like infinite canvas, node connections, and path planning, making the construction of memory palaces intuitive and efficient.
 
-## 特性
+## Features
 
-### 核心功能
-- **节点系统** - 创建、编辑、删除记忆节点，支持自定义名称、颜色、大小
-- **智能连线** - 基于方向的自动节点识别，箭头指向即可连接
-- **几何图形** - 支持矩形、圆形、三角形等辅助标记
-- **无限画布** - 无边界的工作区域，自由缩放与平移
+### Core Functions
+- **Node System** - Create, edit, delete memory nodes with custom names, colors, and sizes
+- **Smart Connections** - Direction-based automatic node recognition, connect by pointing arrows
+- **Geometric Shapes** - Support for rectangles, circles, triangles as auxiliary markers
+- **Infinite Canvas** - Boundary-free workspace with free zoom and pan
 
-### 交互体验
-- **多模式操作** - 选择、平移、节点、连线、图形等工具模式
-- **快捷手势** - 右键拖动平移、滚轮缩放、双击编辑
-- **安卓支持** - 长按拖动平移、触控缩放
+### Interaction Experience
+- **Multi-mode Operations** - Select, pan, node, connection, shape tool modes
+- **Quick Gestures** - Right-click drag to pan, scroll to zoom, double-click to edit
+- **Android Support** - Long-press drag to pan, touch zoom
 
-### 性能优化
-- **QuadTree 空间索引** - O(log n) 节点查找效率
-- **GPU 硬件加速** - Electron 端启用完整 GPU 加速
-- **视口剔除** - 仅渲染可见区域内容
-- **节点缓存** - Konva.js 缓存机制减少重绘
+### Performance Optimization
+- **QuadTree Spatial Index** - O(log n) node lookup efficiency
+- **GPU Hardware Acceleration** - Full GPU acceleration enabled in Electron
+- **Viewport Culling** - Render only visible area content
+- **Node Caching** - Konva.js caching mechanism reduces redraws
 
-### 数据管理
-- **JSON 导出/导入** - 完整项目数据保存与恢复
-- **PNG 导出** - 高清图片导出
+### Data Management
+- **JSON Export/Import** - Complete project data save and restore
+- **PNG Export** - High-resolution image export
 
-## 安装
+## Installation
 
-### Windows 桌面版
+### Windows Desktop
 
 ```bash
-# 克隆仓库
-git clone https://github.com/yourusername/neural-palace.git
-cd neural-palace
+# Clone repository
+git clone https://github.com/sideonkeibulllll/NeuralPalace-memory-palace.git
+cd NeuralPalace-memory-palace
 
-# 安装依赖
+# Install dependencies
 npm install
 
-# 启动应用
+# Start application
 npm start
 
-# 构建可执行文件
+# Build executable
 npm run build:win
 ```
 
-### Android 版
+### Android
 
 ```bash
-# 准备 Web 资源并同步到 Android
+# Prepare web resources and sync to Android
 npm run sync:android
 
-# 使用 Android Studio 打开 android 目录进行构建
-# 或使用 Gradle 命令行构建
+# Open android directory in Android Studio to build
+# Or use Gradle command line
 cd android && ./gradlew assembleDebug
 ```
 
-## 使用指南
+## User Guide
 
-### 工具栏
+### Toolbar
 
-| 工具 | 快捷键 | 说明 |
-|------|--------|------|
-| 选择 | - | 选择、移动、编辑元素 |
-| 平移 | - | 拖动画布 |
-| 节点 | - | 点击放置记忆节点 |
-| 连线 | - | 从节点拖动创建连接线 |
-| 矩形 | - | 绘制矩形区域 |
-| 圆形 | - | 绘制圆形区域 |
-| 三角形 | - | 绘制三角形区域 |
+| Tool | Shortcut | Description |
+|------|----------|-------------|
+| Select | - | Select, move, edit elements |
+| Pan | - | Drag canvas |
+| Node | - | Click to place memory nodes |
+| Connection | - | Drag from node to create connection lines |
+| Rectangle | - | Draw rectangular areas |
+| Circle | - | Draw circular areas |
+| Triangle | - | Draw triangular areas |
 
-### 快捷操作
+### Quick Operations
 
-| 操作 | Windows | Android |
-|------|---------|---------|
-| 缩放 | 鼠标滚轮 | 双指缩放 |
-| 平移 | 右键拖动 / 平移模式 | 长按 0.5s 后拖动 |
-| 编辑节点 | 双击节点 | 双击节点 |
-| 删除 | Delete / Backspace | 删除按钮 |
+| Action | Windows | Android |
+|--------|---------|---------|
+| Zoom | Mouse scroll | Pinch to zoom |
+| Pan | Right-click drag / Pan mode | Long-press 0.5s then drag |
+| Edit Node | Double-click node | Double-click node |
+| Delete | Delete / Backspace | Delete button |
 
-### 节点编辑
+### Node Editing
 
-双击节点打开编辑面板：
-- **名称** - 节点标签文字
-- **颜色** - 节点填充颜色
-- **大小** - 节点半径
+Double-click a node to open the edit panel:
+- **Name** - Node label text
+- **Color** - Node fill color
+- **Size** - Node radius
 
-### 连线操作
+### Connection Operations
 
-1. 选择「连线」工具
-2. 从起始节点按下并拖动
-3. 箭头指向目标节点方向
-4. 松开鼠标，自动连接最近的同向节点
+1. Select the "Connection" tool
+2. Press and drag from the starting node
+3. Point the arrow toward the target node direction
+4. Release mouse, automatically connects to the nearest node in that direction
 
-连线会自动跳过延长线上的中间节点。
+Connections automatically skip intermediate nodes on the extension line.
 
-## 技术架构
+## Technical Architecture
 
 ```
 NeuralPalace
-├── Electron      # Windows 桌面应用框架
-├── Capacitor     # 跨平台移动应用封装
-├── Konva.js      # Canvas 2D 渲染引擎
-└── QuadTree      # 空间索引数据结构
+├── Electron      # Windows desktop application framework
+├── Capacitor     # Cross-platform mobile app wrapper
+├── Konva.js      # Canvas 2D rendering engine
+└── QuadTree      # Spatial index data structure
 ```
 
-### 性能优化策略
+### Performance Optimization Strategies
 
-1. **空间索引** - QuadTree 四叉树实现 O(log n) 查找
-2. **图层分离** - FastLayer 用于非交互网格层
-3. **节点缓存** - `node.cache()` 启用 GPU 纹理缓存
-4. **节流更新** - 视口数据更新限制 100ms 间隔
-5. **硬件加速** - Electron 启用完整 GPU 加速标志
+1. **Spatial Index** - QuadTree implementation for O(log n) lookup
+2. **Layer Separation** - FastLayer for non-interactive grid layer
+3. **Node Caching** - `node.cache()` enables GPU texture caching
+4. **Throttled Updates** - Viewport data updates limited to 100ms intervals
+5. **Hardware Acceleration** - Electron enables full GPU acceleration flags
 
-## 项目结构
+## Project Structure
 
 ```
-neural-palace/
-├── main.js              # Electron 主进程
-├── renderer.js          # 渲染进程核心逻辑
-├── index.html           # 主页面
-├── styles.css           # 样式文件
-├── build-web.js         # Web 资源构建脚本
-├── capacitor.config.json # Capacitor 配置
-├── android/             # Android 项目目录
-├── web/                 # Web 资源目录
-├── dist/                # 构建输出目录
-└── release/             # 发布包目录
+NeuralPalace-memory-palace/
+├── main.js              # Electron main process
+├── renderer.js          # Renderer process core logic
+├── index.html           # Main page
+├── styles.css           # Style file
+├── build-web.js         # Web resource build script
+├── capacitor.config.json # Capacitor configuration
+├── icon.ico             # Windows application icon
+├── icon.png             # Application icon PNG
+├── android/             # Android project directory
+├── web/                 # Web resource directory
+├── dist/                # Build output directory
+└── release/             # Release package directory
 ```
 
-## 开发
+## Development
 
 ```bash
-# 开发模式
+# Development mode
 npm start
 
-# 构建 Windows 版本
+# Build Windows version
 npm run build:win
 
-# 同步 Android 资源
+# Sync Android resources
 npm run sync:android
 ```
 
-## 许可证
+## License
 
 [MIT License](LICENSE)
 
-## 致谢
+## Acknowledgments
 
-- [Konva.js](https://konvajs.org/) - 强大的 Canvas 框架
-- [Electron](https://www.electronjs.org/) - 跨平台桌面应用
-- [Capacitor](https://capacitorjs.com/) - 跨平台移动应用
+- [Konva.js](https://konvajs.org/) - Powerful Canvas framework
+- [Electron](https://www.electronjs.org/) - Cross-platform desktop applications
+- [Capacitor](https://capacitorjs.com/) - Cross-platform mobile applications
 
 ---
 
