@@ -1,0 +1,8 @@
+{
+  "appId": "com.memorypalace.app",
+  "appName": "Memory Palace",
+  "webDir": "web",
+  "server": {
+    "androidScheme": "https"
+  }
+}

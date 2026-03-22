@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #1a1a2e;
+    color: #eaeaea;
+    overflow: hidden;
+    user-select: none;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#toolbar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #16213e;
+    border-bottom: 1px solid #0f3460;
+    flex-wrap: wrap;
+}
+
+.tool-group {
+    display: flex;
+    gap: 4px;
+    padding-right: 8px;
+    border-right: 1px solid #0f3460;
+}
+
+.tool-group:last-child {
+    border-right: none;
+}
+
+.tool-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #a0a0a0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.tool-btn:hover {
+    background: #0f3460;
+    color: #ffffff;
+}
+
+.tool-btn.active {
+    background: #e94560;
+    color: #ffffff;
+}
+
+.tool-btn.danger:hover {
+    background: #dc3545;
+    color: #ffffff;
+}
+
+#canvas-container {
+    flex: 1;
+    position: relative;
+    background: #0f0f1a;
+    overflow: hidden;
+}
+
+#canvas-container canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#node-editor {
+    position: fixed;
+    top: 60px;
+    right: 12px;
+    width: 220px;
+    background: #16213e;
+    border: 1px solid #0f3460;
+    border-radius: 8px;
+    padding: 12px;
+    z-index: 100;
+}
+
+#node-editor.hidden {
+    display: none;
+}
+
+.editor-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #0f3460;
+}
+
+.editor-field {
+    margin-bottom: 10px;
+}
+
+.editor-field label {
+    display: block;
+    font-size: 12px;
+    color: #a0a0a0;
+    margin-bottom: 4px;
+}
+
+.editor-field input[type="text"],
+.editor-field input[type="number"] {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #0f3460;
+    border-radius: 4px;
+    background: #1a1a2e;
+    color: #eaeaea;
+    font-size: 13px;
+}
+
+.editor-field input[type="text"]:focus,
+.editor-field input[type="number"]:focus {
+    outline: none;
+    border-color: #e94560;
+}
+
+.editor-field input[type="color"] {
+    width: 100%;
+    height: 32px;
+    border: 1px solid #0f3460;
+    border-radius: 4px;
+    background: #1a1a2e;
+    cursor: pointer;
+}
+
+.editor-field input[type="range"] {
+    width: 100%;
+    cursor: pointer;
+}
+
+.apply-btn {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 4px;
+    background: #e94560;
+    color: #ffffff;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.apply-btn:hover {
+    background: #ff6b6b;
+}
+
+#status-bar {
+    display: flex;
+    gap: 20px;
+    padding: 6px 12px;
+    background: #16213e;
+    border-top: 1px solid #0f3460;
+    font-size: 12px;
+    color: #a0a0a0;
+}
+
+#status-bar span {
+    display: flex;
+    align-items: center;
+}
+
+.grid-pattern {
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+@media (max-width: 768px) {
+    #toolbar {
+        padding: 6px 8px;
+    }
+    
+    .tool-btn {
+        width: 32px;
+        height: 32px;
+    }
+    
+    #node-editor {
+        width: 200px;
+        right: 8px;
+    }
+}

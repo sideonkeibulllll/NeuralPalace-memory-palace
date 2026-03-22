@@ -1,0 +1,55 @@
+{
+  "name": "memory-palace",
+  "version": "1.0.0",
+  "description": "Memory Palace Navigator - A node-based memory palace visualization tool",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win --x64",
+    "prepare:web": "node build-web.js",
+    "sync:android": "npm run prepare:web && npx cap sync android",
+    "build:android": "npm run sync:android"
+  },
+  "keywords": ["memory-palace", "mind-map", "visualization"],
+  "author": "sideonkeibulllll",
+  "license": "MIT",
+  "devDependencies": {
+    "@capacitor/android": "^8.2.0",
+    "@capacitor/cli": "^8.2.0",
+    "@capacitor/core": "^8.2.0",
+    "@capacitor/filesystem": "^8.1.2",
+    "@capacitor/share": "^8.0.1",
+    "electron": "^40.8.0",
+    "electron-builder": "^26.8.1"
+  },
+  "dependencies": {
+    "konva": "^9.3.6"
+  },
+  "build": {
+    "appId": "com.memorypalace.app",
+    "productName": "MemoryPalace",
+    "files": [
+      "**/*",
+      "!web/**",
+      "!android/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
